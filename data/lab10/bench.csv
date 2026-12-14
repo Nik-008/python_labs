@@ -1,0 +1,5 @@
+operation,n,list_sec,fast_struct_sec,speedup
+queue_pop,10000,0.005763,0.000533,10.82x
+queue_pop,100000,0.931027,0.010830,85.96x
+prepend,10000,0.016458,0.002190,7.51x
+prepend,100000,1.725776,0.022348,77.22x
